@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "4.0.8",
+      "released_at": "2026-11-18T02:47:30Z",
+      "download_url": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.0.8/NodOne-Setup-v4.0.8.exe",
+      "filename": "NodOne-Setup-v4.0.8.exe",
+      "sha256": "50598cff319fb1d3fd6489c5314fab12a90b3d0501d1caf192884b03acd7bbcf",
+      "notes": "Fixes from the 15 Nov walk: ECC register, DENR forms, Billing, Meetings and more.",
+      "min_supported_version": null
+    },
+    {
       "version": "4.0.7",
       "released_at": "2026-11-07T16:23:03Z",
       "download_url": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.0.7/NodOne-Setup-v4.0.7.exe",
@@ -487,5 +496,5 @@
       "min_supported_version": null
     }
   ],
-  "latest": "4.0.7"
+  "latest": "4.0.8"
 }
