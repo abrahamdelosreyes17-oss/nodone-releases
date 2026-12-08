@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "4.0.9",
+      "released_at": "2026-12-08T12:07:32Z",
+      "download_url": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.0.9/NodOne-Setup-v4.0.9.exe",
+      "filename": "NodOne-Setup-v4.0.9.exe",
+      "sha256": "fc68cb2c1ac871f387f59cf3f4ac40e32382f9b1fb26ccb8b021f2926eef6152",
+      "notes": "Edit Communications messages, double-click a file to open it, sub-subtasks from Add task.",
+      "min_supported_version": null
+    },
+    {
       "version": "4.0.8",
       "released_at": "2026-11-18T02:47:30Z",
       "download_url": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.0.8/NodOne-Setup-v4.0.8.exe",
@@ -496,5 +505,5 @@
       "min_supported_version": null
     }
   ],
-  "latest": "4.0.8"
+  "latest": "4.0.9"
 }
