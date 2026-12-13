@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "4.1.0",
+      "released_at": "2026-12-13T15:07:10Z",
+      "download_url": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.1.0/NodOne-Setup-v4.1.0.exe",
+      "filename": "NodOne-Setup-v4.1.0.exe",
+      "sha256": "453973aeefe9235da832db46be4f4c4045314061a1b8eca7b29736d6b26a43e3",
+      "notes": "Profiles: a personal NodOne kept apart from work. The ECC tab is now Permits, with kinds and attached files.",
+      "min_supported_version": null
+    },
+    {
       "version": "4.0.9",
       "released_at": "2026-12-08T12:07:32Z",
       "download_url": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.0.9/NodOne-Setup-v4.0.9.exe",
@@ -505,5 +514,5 @@
       "min_supported_version": null
     }
   ],
-  "latest": "4.0.9"
+  "latest": "4.1.0"
 }
