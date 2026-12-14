@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "4.1.2",
+      "released_at": "2026-12-14T03:32:05Z",
+      "download_url": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.1.2/NodOne-Setup-v4.1.2.exe",
+      "filename": "NodOne-Setup-v4.1.2.exe",
+      "sha256": "d71dca54b31f5d41cb522c368912b3a06c29f824143bfdca9280555ea9895580",
+      "notes": "A personal profile is NodOne's personal version: projects go by their names, with no number, client or required deadline.",
+      "min_supported_version": null
+    },
+    {
       "version": "4.1.1",
       "released_at": "2026-12-13T17:52:45Z",
       "download_url": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.1.1/NodOne-Setup-v4.1.1.exe",
@@ -523,5 +532,5 @@
       "min_supported_version": null
     }
   ],
-  "latest": "4.1.1"
+  "latest": "4.1.2"
 }
