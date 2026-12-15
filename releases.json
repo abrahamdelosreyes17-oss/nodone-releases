@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "4.1.4",
+      "released_at": "2026-12-15T17:54:58Z",
+      "download_url": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.1.4/NodOne-Setup-v4.1.4.exe",
+      "filename": "NodOne-Setup-v4.1.4.exe",
+      "sha256": "d8f73ec5d2c0982f72ecd94de113fa17a6aea904d4776cea67325554857a1d13",
+      "notes": "A harmless window notice is no longer sent as a problem report.",
+      "min_supported_version": null
+    },
+    {
       "version": "4.1.3",
       "released_at": "2026-12-14T14:37:48Z",
       "download_url": "https://github.com/abrahamdelosreyes17-oss/nodone-releases/releases/download/v4.1.3/NodOne-Setup-v4.1.3.exe",
@@ -541,5 +550,5 @@
       "min_supported_version": null
     }
   ],
-  "latest": "4.1.3"
+  "latest": "4.1.4"
 }
